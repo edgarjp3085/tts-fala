@@ -1,0 +1,5 @@
+piper/
+voices/
+*.wav
+__pycache__/
+server.log
